@@ -6,6 +6,8 @@
 
 | | |
 |---|---|
+| **Author** | Spark.Cakes |
+| **Series** | Advent of Cyber 2026 Side Quests |
 | **Target** | `<target>` (`TBL-JUMP-01`) |
 | **Starting access** | `TBL-JUMP-01\testuser` (plain user, no admin credentials) |
 | **Final result** | Code execution as `nt authority\system`, user and root flags recovered |
