@@ -265,3 +265,9 @@ Administrators.
 - The stack overflow in `GatherSessionAssetInfo` is documented as the cause
   of the crash dump; the privilege-escalation path actually used is the
   debug-trigger / handed-down-handle chain above.
+
+---
+
+## Series navigation
+
+[← SQ3](https://github.com/its-sparky/SQ3-AoC-2026-Doctors-Orders_writeup) · [SQ5 →](https://github.com/its-sparky/SQ5-AoC-2026-Silent-Night_writeup)
