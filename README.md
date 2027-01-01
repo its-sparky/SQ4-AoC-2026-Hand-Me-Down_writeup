@@ -1,6 +1,6 @@
 # SQ4: Hand-Me-Down — TBL-JUMP-01
 
-> **Private writeup.** Not for publication before around New Year.
+> Part of the Advent of Cyber 2026 Sidequest writeup series by Spark.Cakes. Flags, credentials and instance identifiers are redacted.
 
 **TryHackMe Advent of Cyber 2026, Side Quest 4 · Cypher Creek Utility District · Windows Reverse Engineering / Service Abuse**
 
